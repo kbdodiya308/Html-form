@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Form with Animations</title>
+
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+<div class="head">
+  <h1>Modern Registration Form</h1>
+</div>
+
+<div class="form-container">
+  <form action="post" id="mainForm">
+    <div class="form-group">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name..." required>
+    </div>
+    
+    <div class="form-group">
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+    </div>
+    
+    <div class="form-group">
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" minlength="10" maxlength="10" 
+             placeholder="Enter 10-digit number..." required>
+    </div>
+    
+    <div class="form-group">
+      <label for="gender">Gender:</label>
+      <div class="radio-group">
+        <label class="radio-option">
+          <input type="radio" name="gender" value="male">
+          <span>Male</span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="gender" value="female">
+          <span>Female</span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="gender" value="other">
+          <span>Other</span>
+        </label>
+      </div>
+    </div>
+    
+    <div class="form-group">
+      <label for="country">Country:</label>
+      <select id="country" name="country" required>
+        <option value="">Select your country</option>
+        <option value="ind">India</option>
+        <option value="usa">United States</option>
+        <option value="uk">United Kingdom</option>
+        <option value="canada">Canada</option>
+        <option value="australia">Australia</option>
+        <option value="china">China</option>
+      </select>
+    </div>
+    
+    <div class="form-group">
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" min="18" max="100" placeholder="Minimum age: 18" required>
+    </div>
+    
+    <div class="form-group">
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required>
+    </div>
+    
+    <div class="form-group">
+      <label for="website">Website:</label>
+      <input type="url" id="website" name="website" placeholder="https://example.com">
+    </div>
+    
+    <div class="form-group">
+      <label for="resume">Upload Resume:</label>
+      <div class="file-input-container">
+        <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx">
+        <span class="file-input-button">Choose File</span>
+        <span id="file-name" class="file-name">No file chosen</span>
+      </div>
+    </div>
+    
+    <div class="form-group">
+      <label for="experience">Your Experience:</label>
+      <textarea id="experience" name="experience" rows="4" placeholder="Tell us about your experience..."></textarea>
+    </div>
+    
+    <div class="form-group">
+      <div class="button-group">
+        <button type="reset" class="reset-btn">Reset Form</button>
+        <button type="submit" class="submit-btn">Submit Now</button>
+      </div>
+    </div>
+  </form>
+</div>
+
+<footer>
+  <p>Modern Form &copy; 2023 | All form fields are required unless specified</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
